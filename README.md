@@ -27,8 +27,8 @@ Other options: `--force` (overwrite an existing install), `--dir <path>`,
 npx skills add lmentrix/swiftui_learning_skill
 ```
 
-**Claude.ai / Claude desktop:** download `swiftui-tutor.skill` from the
-[latest release](https://github.com/lmentrix/swiftui_learning_skill/releases/latest)
+**Claude.ai / Claude desktop:** download
+[`dist/swiftui-tutor.skill`](https://github.com/lmentrix/swiftui_learning_skill/raw/main/dist/swiftui-tutor.skill)
 and upload it under Settings → Capabilities → Skills.
 
 **By hand:** copy `skills/swiftui-tutor` into `~/.claude/skills/`.
