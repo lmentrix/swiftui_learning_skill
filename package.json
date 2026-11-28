@@ -1,0 +1,33 @@
+{
+  "name": "swiftui-tutor-skill",
+  "version": "1.0.0",
+  "description": "A Claude skill that teaches Swift and SwiftUI, from language basics to UI design and shipping complete apps.",
+  "bin": {
+    "swiftui-tutor-skill": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "agent-skill",
+    "skill",
+    "swift",
+    "swiftui",
+    "ios",
+    "tutorial",
+    "course"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lmentrix/swiftui_learning_skill.git"
+  },
+  "homepage": "https://github.com/lmentrix/swiftui_learning_skill#readme",
+  "bugs": "https://github.com/lmentrix/swiftui_learning_skill/issues",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.7"
+  }
+}
